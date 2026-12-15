@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-MY" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060d1a">
+  <meta name="description" content="A full-stack FYP allocation platform with SBERT semantic matching, genetic algorithm optimisation, and min-cost flow panel assignment.">
+  <meta property="og:title" content="FYP MatchHub — Low En Dong">
+  <meta property="og:description" content="A full-stack FYP allocation platform with SBERT semantic matching, genetic algorithm optimisation, and min-cost flow panel assignment.">
+  <meta property="og:type" content="website">
+  <title>FYP MatchHub — Low En Dong</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=6ad5a0cc88">
+  <script>
+    try {
+      if (localStorage.getItem('led-combined-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light'
+        document.querySelector('meta[name="theme-color"]').content = '#fcfbf9'
+      }
+    } catch {}
+  </script>
+  <script defer src="main.js?v=374de49024"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="code" viewBox="0 0 32 28"><path d="m8 7-6 7 6 7m16-14 6 7-6 7M19 3l-6 22" stroke-width="3.35"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-6 11-8 12-2-1-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+      <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.09 1.78 1.2 1.78 1.2 1.03 1.77 2.72 1.26 3.39.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.07 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.59.23 2.77.11 3.07.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.1 1.3h17.8a1.8 1.8 0 0 1 1.8 1.8v17.8a1.8 1.8 0 0 1-1.8 1.8H3.1a1.8 1.8 0 0 1-1.8-1.8V3.1a1.8 1.8 0 0 1 1.8-1.8ZM6.3 4.3a1.92 1.92 0 1 0 0 3.84 1.92 1.92 0 0 0 0-3.84ZM4.65 9.6v10h3.3v-10zm5.35 0v10h3.31v-5.05c0-1.4.32-2.58 1.9-2.58 1.57 0 1.64 1.41 1.64 2.68v4.95h3.3v-5.56c0-2.89-.62-4.73-3.81-4.73-1.49 0-2.48.82-2.89 1.58h-.05V9.6Z"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.6"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9.1 9.1 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.4V4m0 16v2.6M1.4 12H4m16 0h2.6M4.5 4.5l1.9 1.9m11.2 11.2 1.9 1.9m0-15-1.9 1.9M6.4 17.6l-1.9 1.9"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+      <symbol id="bars" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+      <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM14 2v6h5M8 12h7M8 16h6"/></symbol>
+    </defs>
+  </svg>
+  <header class="bar">
+    <div class="wrap bar-in">
+      <button class="icon-button menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav" type="button" hidden><svg class="icon i-bars" aria-hidden="true"><use href="#bars"/></svg><svg class="icon i-close" aria-hidden="true"><use href="#close"/></svg></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects" aria-current="page">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#education">Education</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-button theme" type="button" aria-label="Switch to light mode" hidden><svg class="icon i-moon" aria-hidden="true"><use href="#moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="#sun"/></svg></button>
+        <a href="index.html#contact" class="btn small">Contact <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="study">
+    <div class="study-links">
+      <a class="link back" href="index.html#matchhub"><svg class="icon i-right" aria-hidden="true"><use href="#right"/></svg> Back to projects</a>
+      <a href="cinematch.html" class="link" aria-label="Next project, CineMatch">CineMatch <svg class="icon i-right" aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+    <article class="study-card">
+      <figure class="screenshot">
+        <a href="assets/matchhub-dashboard.png" target="_blank" rel="noopener" title="Open full-size screenshot">
+          <img src="assets/matchhub-dashboard.png" width="1897" height="1034" alt="FYP MatchHub student dashboard showing project information, announcements and deadlines">
+        </a>
+      </figure>
+      <p class="case-kicker">Full Stack · Matching Algorithm · AI</p>
+      <h1>FYP MatchHub</h1>
+      <p class="description">A full-stack final-year project (FYP) management platform built with React and FastAPI, with JWT role-based access for students, supervisors, coordinators and external collaborators. It scores student–title fit using Sentence-BERT embeddings and skill matching, and weights the criteria with the Entropy Weight Method.</p>
+      <p class="description">It then generates quota-constrained allocations with a Genetic Algorithm and assigns examiner panels as a min-cost flow problem. Uploaded documents are parsed with PyMuPDF, Tesseract OCR and Gemini to build student profiles automatically.</p>
+      <ul class="tools" aria-label="Tools and technologies"><li>React</li><li>Vite</li><li>FastAPI</li><li>Python</li><li>SQLAlchemy</li><li>MySQL</li><li>JWT</li><li>Sentence-BERT</li><li>Gemini</li><li>Tesseract OCR</li></ul>
+      <a class="btn primary" href="https://github.com/lowendong/fyp-matchhub" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for FYP MatchHub">GitHub <svg class="icon i-right" aria-hidden="true"><use href="#right"/></svg></a>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Low En Dong</span>
+      <div>
+        <a href="https://github.com/lowendong" target="_blank" rel="noopener noreferrer" class="link">GitHub <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://www.linkedin.com/in/lowendong/" target="_blank" rel="noopener noreferrer" class="link">LinkedIn <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#main" class="link">Back to top <svg class="icon i-down" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

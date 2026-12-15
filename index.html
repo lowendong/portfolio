@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en-MY" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060d1a">
+  <meta name="description" content="Low En Dong, final-year Computer Science student studying Software Engineering at Universiti Malaya. Projects in full-stack development, test automation and data analysis.">
+  <meta property="og:title" content="Low En Dong · Software Engineering">
+  <meta property="og:description" content="Projects and experience in full-stack development, automated testing and data analysis. Based in Kuala Lumpur, Malaysia.">
+  <meta property="og:type" content="website">
+  <title>Low En Dong — Software Engineering</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=6ad5a0cc88">
+  <script>
+    try {
+      if (localStorage.getItem('led-combined-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light'
+        document.querySelector('meta[name="theme-color"]').content = '#fcfbf9'
+      }
+    } catch {}
+  </script>
+  <script defer src="main.js?v=374de49024"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="code" viewBox="0 0 32 28"><path d="m8 7-6 7 6 7m16-14 6 7-6 7M19 3l-6 22" stroke-width="3.35"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-6 11-8 12-2-1-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+      <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.09 1.78 1.2 1.78 1.2 1.03 1.77 2.72 1.26 3.39.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.07 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.59.23 2.77.11 3.07.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.1 1.3h17.8a1.8 1.8 0 0 1 1.8 1.8v17.8a1.8 1.8 0 0 1-1.8 1.8H3.1a1.8 1.8 0 0 1-1.8-1.8V3.1a1.8 1.8 0 0 1 1.8-1.8ZM6.3 4.3a1.92 1.92 0 1 0 0 3.84 1.92 1.92 0 0 0 0-3.84ZM4.65 9.6v10h3.3v-10zm5.35 0v10h3.31v-5.05c0-1.4.32-2.58 1.9-2.58 1.57 0 1.64 1.41 1.64 2.68v4.95h3.3v-5.56c0-2.89-.62-4.73-3.81-4.73-1.49 0-2.48.82-2.89 1.58h-.05V9.6Z"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.6"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9.1 9.1 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.4V4m0 16v2.6M1.4 12H4m16 0h2.6M4.5 4.5l1.9 1.9m11.2 11.2 1.9 1.9m0-15-1.9 1.9M6.4 17.6l-1.9 1.9"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+      <symbol id="bars" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="burst" viewBox="0 0 40 40"><path stroke-width="5" stroke-linecap="butt" d="M20 1v38M1 20h38M3.55 10.5l32.9 19m-32.9 0 32.9-19M10.5 3.55l19 32.9m0-32.9-19 32.9"/></symbol>
+      <symbol id="spark" viewBox="0 0 60 60"><path d="M30 2Q32 28 58 30Q32 32 30 58Q28 32 2 30Q28 28 30 2Z" stroke-width="2.7"/></symbol>
+      <symbol id="window" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.1m3 0h.1"/></symbol>
+      <symbol id="data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8.4" ry="3.1"/><path d="M3.6 5v14a8.4 3.1 0 0 0 16.8 0V5M3.6 12a8.4 3.1 0 0 0 16.8 0"/></symbol>
+      <symbol id="test" viewBox="0 0 24 24"><path d="m12 2 9 4v5q0 7-9 11-9-4-9-11V6l9-4Zm-4 9 3 3 5-5"/></symbol>
+      <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9 0h7"/></symbol>
+      <symbol id="book" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5L1 9Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
+      <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="8.6" r="6.5"/><path d="M7.5 13.6 6 22l6-3 6 3-1.5-8.4"/></symbol>
+      <symbol id="instagram" viewBox="0 0 24 24"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.7"/><circle cx="12" cy="12" r="4.7"/><circle cx="17.8" cy="6.2" r="1.25" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5m-5 3v5m-5 1h10"/></symbol>
+      <symbol id="certificate" viewBox="0 0 24 24"><path d="M11 18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7M6 7h10M6 11h4"/><circle cx="16.5" cy="13.5" r="3.5"/><path d="m14 16-1 6 3.5-2 3.5 2-1-6"/></symbol>
+      <symbol id="open-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+  <header class="bar">
+    <div class="wrap bar-in">
+      <button class="icon-button menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav" type="button" hidden><svg class="icon i-bars" aria-hidden="true"><use href="#bars"/></svg><svg class="icon i-close" aria-hidden="true"><use href="#close"/></svg></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-button theme" type="button" aria-label="Switch to light mode" hidden><svg class="icon i-moon" aria-hidden="true"><use href="#moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="#sun"/></svg></button>
+        <a href="#contact" class="btn small">Contact <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="name">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="wrap intro">
+        <div class="bio">
+          <h1 id="name"><span class="greeting">Hi, I’m</span> Low En Dong</h1>
+          <p class="role">Software Engineering Student</p>
+          <p class="summary">Currently studying at <span>Universiti Malaya</span>.</p>
+          <div class="cta">
+            <a href="#projects" class="btn primary">View projects <svg class="icon i-down" aria-hidden="true"><use href="#down"/></svg></a>
+            <a href="assets/Low-En-Dong-Resume.pdf" class="btn outline" download>Resume <svg class="icon i-download" aria-hidden="true"><use href="#download"/></svg></a>
+          </div>
+          <div class="meta">
+            <a class="social" href="https://github.com/lowendong" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg class="icon i-github" aria-hidden="true"><use href="#github"/></svg></a>
+            <a class="social" href="https://www.linkedin.com/in/lowendong/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg class="icon i-linkedin" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <a class="social" href="mailto:lowendong@gmail.com" aria-label="Email Low En Dong" title="Email"><svg class="icon i-mail" aria-hidden="true"><use href="#mail"/></svg></a>
+            <span class="where"><svg class="icon i-pin" aria-hidden="true"><use href="#pin"/></svg> Kuala Lumpur, Malaysia</span>
+          </div>
+        </div>
+        <div class="art">
+          <div class="portrait">
+            <svg class="orbit" viewBox="0 0 500 500" aria-hidden="true">
+              <ellipse cx="250" cy="262" rx="251" ry="119" transform="rotate(-25 250 262)" />
+            </svg>
+            <div class="crop">
+              <img class="headshot" src="assets/en-dong-portrait.jpg" alt="Portrait of Low En Dong" width="900" height="900" fetchpriority="high">
+            </div>
+            <svg class="orbit front" viewBox="0 0 500 500" aria-hidden="true">
+              <path d="M22.5 368.1A251 119 -25 0 0 477.5 155.9" />
+            </svg>
+            <span class="sticker" aria-hidden="true"><svg class="icon i-code" aria-hidden="true"><use href="#code"/></svg></span>
+            <span class="star star-a" aria-hidden="true"><svg class="icon i-spark" aria-hidden="true"><use href="#spark"/></svg></span>
+            <span class="star star-b" aria-hidden="true"><svg class="icon i-spark" aria-hidden="true"><use href="#spark"/></svg></span>
+            <span class="star star-c" aria-hidden="true"><svg class="icon i-spark" aria-hidden="true"><use href="#spark"/></svg></span>
+            <svg class="rays" viewBox="0 0 66 60" fill="none" aria-hidden="true">
+              <path d="M5 34 9 4M21 39Q30 21 43 13M30 53l29-5" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+            </svg>
+            <div class="hello" aria-hidden="true">
+              <svg viewBox="0 0 90 55" fill="none"><path d="M88 48C73 58 41 55 42 35C43 22 60 22 58 34C55 54 18 39 5 5M3 22 4 3l17 8" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Hello, world!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section projects" aria-labelledby="project-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="project-title">Projects</h2>
+          <a class="link" href="https://github.com/lowendong" target="_blank" rel="noopener noreferrer">View GitHub <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="project-carousel" role="group" aria-roledescription="carousel" aria-label="Portfolio projects">
+          <div class="carousel-controls" hidden>
+            <button type="button" class="icon-button previous" aria-label="Previous group of projects" aria-controls="project-list">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-6 7 6 7"/></svg>
+            </button>
+            <button type="button" class="icon-button next" aria-label="Next group of projects" aria-controls="project-list">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 6 7-6 7"/></svg>
+            </button>
+            <span role="status" aria-atomic="true"></span>
+          </div>
+          <div class="project-grid" id="project-list">
+            <!-- Add another article here with a unique id, image, project details and links. -->
+            <article class="project matchhub" id="matchhub">
+              <a class="project-preview" href="matchhub.html" aria-label="View FYP MatchHub project details">
+                <div class="artwork screenshot">
+                  <img src="assets/matchhub-dashboard.png" width="1897" height="1034" loading="lazy" alt="FYP MatchHub student dashboard showing project information, announcements and deadlines">
+                </div>
+                <div class="project-label"><h3>FYP MatchHub</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>React</li><li>FastAPI</li><li>MySQL</li></ul>
+              <p>A full-stack FYP allocation platform with SBERT semantic matching, genetic algorithm optimisation, and min-cost flow panel assignment.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/lowendong/fyp-matchhub" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for FYP MatchHub">GitHub</a>
+                <a class="btn outline" href="matchhub.html" aria-label="Read more about FYP MatchHub">Read More</a>
+              </div>
+            </article>
+            <article class="project cinematch" id="cinematch">
+              <a class="project-preview" href="cinematch.html" aria-label="View CineMatch project details">
+                <div class="artwork">
+                  <img src="assets/cinematch.png" loading="lazy" alt="CineMatch landing page with film recommendations and sign-in options">
+                </div>
+                <div class="project-label"><h3>CineMatch</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>React</li><li>Node.js</li><li>MongoDB</li></ul>
+              <p>A movie discovery web app with trailers, personal lists, star-rated reviews and an AI chat assistant.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/zec0816/WPCineMatch" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for CineMatch">GitHub</a>
+                <a class="btn outline" href="cinematch.html" aria-label="Read more about CineMatch">Read More</a>
+              </div>
+            </article>
+            <article class="project spotify" id="spotify">
+              <a class="project-preview" href="spotify.html" aria-label="View Spotify Vibe Check project details">
+                <div class="artwork screenshot">
+                  <img src="assets/spotify-recommendations.png" width="1917" height="1027" loading="lazy" alt="Spotify Vibe Check showing song recommendations and the audio profile for Take Me Home, Country Roads">
+                </div>
+                <div class="project-label"><h3>Spotify Vibe Check</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Python</li><li>Scikit-learn</li><li>Streamlit</li></ul>
+              <p>An ML music recommender that groups tracks by their audio features using PCA, K-Means clustering, and cosine similarity with LLM-generated explanations.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/roujunn/Spotify-Vibe-Check" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Spotify Vibe Check">GitHub</a>
+                <a class="btn outline" href="spotify.html" aria-label="Read more about Spotify Vibe Check">Read More</a>
+              </div>
+            </article>
+            <article class="project drone4dengue" id="drone4dengue">
+              <a class="project-preview" href="drone4dengue.html" aria-label="View Drone4Dengue project details">
+                <div class="artwork screenshot">
+                  <img src="assets/drone4dengue-predictions.png" width="1148" height="523" loading="lazy" alt="Drone4Dengue Prediction &amp; Alert dashboard with service status and a dengue risk map">
+                </div>
+                <div class="project-label"><h3>Drone4Dengue</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Python</li><li>Selenium</li><li>Appium</li></ul>
+              <p>Cross-platform E2E test automation for a dengue surveillance system using pytest, Selenium WebDriver, and Appium.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/zec0816/drone4dengue-testscripts" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Drone4Dengue">GitHub</a>
+                <a class="btn outline" href="drone4dengue.html" aria-label="Read more about Drone4Dengue">Read More</a>
+              </div>
+            </article>
+            <article class="project umdac" id="umdac">
+              <a class="project-preview" href="umdac.html" aria-label="View UMDAC Datathon project details">
+                <div class="artwork screenshot">
+                  <img src="assets/umdac-payment-clock.png" width="940" height="533" loading="lazy" alt="UMDAC Datathon slide comparing hourly payments between Switzerland and the US and showing that the ordering country’s clock fits better">
+                </div>
+                <div class="project-label"><h3>UMDAC Datathon</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Python</li><li>DuckDB</li><li>pandas</li></ul>
+              <p>A hypothesis-driven analysis of 1M+ synthetic Swift payments using DuckDB, network modelling, and ridge regression.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/lowendong/umdac-datathon-2026" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for UMDAC Datathon">GitHub</a>
+                <a class="btn outline" href="umdac.html" aria-label="Read more about UMDAC Datathon">Read More</a>
+              </div>
+            </article>
+            <article class="project traccar" id="traccar">
+              <a class="project-preview" href="traccar.html" aria-label="View Traccar Security Hardening project details">
+                <div class="artwork screenshot">
+                  <img src="assets/traccar-map.png" width="1917" height="1088" loading="lazy" alt="Traccar GPS tracking interface with a world map and an Add device link">
+                </div>
+                <div class="project-label"><h3>Traccar Security Hardening</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Java</li><li>JUnit</li><li>Jetty</li></ul>
+              <p>Security improvements for Traccar, an open-source GPS tracking server, planned with change impact analysis.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/ngyuheng2003/traccar" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Traccar Security Hardening">GitHub</a>
+                <a class="btn outline" href="traccar.html" aria-label="Read more about Traccar Security Hardening">Read More</a>
+              </div>
+            </article>
+            <article class="project easyfit" id="easyfit">
+              <a class="project-preview" href="easyfit.html" aria-label="View EasyFit project details">
+                <div class="artwork">
+                  <div class="app-screens">
+                    <img src="assets/easyfit-mood.png" width="360" height="644" loading="lazy" alt="EasyFit mood tracker with calendar and mood options">
+                    <img src="assets/easyfit-home.png" width="360" height="690" loading="lazy" alt="EasyFit home screen with diet, quiz, mood and health shortcuts">
+                    <img src="assets/easyfit-quiz.png" width="360" height="690" loading="lazy" alt="EasyFit options to create and answer health quizzes">
+                  </div>
+                </div>
+                <div class="project-label"><h3>EasyFit</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Java</li><li>Android</li><li>Firebase</li></ul>
+              <p>An Android wellness app with a mood tracker, balanced-meal checker, health quizzes and a community feed.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/jiayeekwong/Mobile-App-Development-Project" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for EasyFit">GitHub</a>
+                <a class="btn outline" href="easyfit.html" aria-label="Read more about EasyFit">Read More</a>
+              </div>
+            </article>
+            <article class="project" id="escape-lab-x">
+              <a class="project-preview" href="escape-lab-x.html" aria-label="View Escape Lab X project details">
+                <div class="artwork screenshot">
+                  <img src="assets/escape-lab-x-agent-select.png" width="642" height="385" loading="lazy" alt="Escape Lab X character selection screen with Agent Gas, Agent Liquid and Agent Solid">
+                </div>
+                <div class="project-label"><h3>Escape Lab X</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Unity</li></ul>
+              <p>A Unity game where players choose an agent with a unique ability to get past lab hazards and obstacles.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/lim-glitch/gamedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Escape Lab X">GitHub</a>
+                <a class="btn outline" href="escape-lab-x.html" aria-label="Read more about Escape Lab X">Read More</a>
+              </div>
+            </article>
+            <article class="project" id="campus-fire-escape">
+              <a class="project-preview" href="campus-fire-escape.html" aria-label="View Campus Fire Escape project details">
+                <div class="artwork screenshot">
+                  <img src="assets/campus-fire-escape-gameplay.png" width="1919" height="952" loading="lazy" alt="Campus Fire Escape gameplay showing a student with an extinguisher, a wall of flames, and the countdown and score">
+                </div>
+                <div class="project-label"><h3>Campus Fire Escape</h3></div>
+              </a>
+              <ul class="tools" aria-label="Technologies"><li>Unity</li><li>C#</li></ul>
+              <p>A 2D evacuation game where players navigate smoke and flames and race to reach the exit before time runs out.</p>
+              <div class="project-links">
+                <a class="btn primary" href="https://github.com/lowendong/CampusFireEscape" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Campus Fire Escape">GitHub</a>
+                <a class="btn outline" href="campus-fire-escape.html" aria-label="Read more about Campus Fire Escape">Read More</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title"><svg class="icon i-burst" aria-hidden="true"><use href="#burst"/></svg>Technical skills</h2>
+        <div class="skill-list">
+          <div>
+            <h3><svg class="icon i-terminal" aria-hidden="true"><use href="#terminal"/></svg>Programming</h3>
+            <ul><li>Python</li><li>JavaScript</li><li>Java</li><li>SQL</li><li>C++</li></ul>
+          </div>
+          <div>
+            <h3><svg class="icon i-window" aria-hidden="true"><use href="#window"/></svg>Web development</h3>
+            <ul><li>React</li><li>FastAPI</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>HTML</li><li>CSS</li><li>Streamlit</li></ul>
+          </div>
+          <div>
+            <h3><svg class="icon i-data" aria-hidden="true"><use href="#data"/></svg>Database</h3>
+            <ul><li>MySQL</li><li>DuckDB</li><li>PostgreSQL</li><li>SQLite</li><li>MongoDB</li><li>Firebase</li></ul>
+          </div>
+          <div>
+            <h3><svg class="icon i-test" aria-hidden="true"><use href="#test"/></svg>Testing & tools</h3>
+            <ul><li>pytest</li><li>Selenium</li><li>Appium</li><li>Postman</li><li>Git</li><li>Android Studio</li><li>Unity</li><li>Figma</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section split" aria-labelledby="exp-title">
+      <div class="wrap">
+        <h2 id="exp-title"><svg class="icon i-burst" aria-hidden="true"><use href="#burst"/></svg>Experience</h2>
+        <div class="rows">
+          <article>
+            <p class="eyebrow">2026 <span>Competition</span></p>
+            <h3>Huawei ICT Competition</h3>
+            <p>Advanced to the national finals of the Cloud Track.</p>
+          </article>
+          <article>
+            <p class="eyebrow">Dec 2026 <span>Software maintenance</span></p>
+            <h3>Open-source maintenance and architecture analysis</h3>
+            <p>Assessed the impact of adding HTTP security headers to Traccar and identified 19 components for retesting. Mapped 36 dependencies across 23 Floreant POS classes and proposed a five-component redesign.</p>
+          </article>
+          <article>
+            <p class="eyebrow">Nov 2026 <span>Competition</span></p>
+            <h3>UMDAC Datathon</h3>
+            <p>Tested 32 hypotheses using over a million synthetic cross-border payments. Built a ridge regression model that reduced prediction error by 79% compared with a route-based baseline.</p>
+          </article>
+          <article>
+            <p class="eyebrow">2025 <span>Competition</span></p>
+            <h3>UM Hackathon</h3>
+            <p>Co-developed a prototype AI sales assistant.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section split" aria-labelledby="edu-title">
+      <div class="wrap">
+        <h2 id="edu-title"><svg class="icon i-burst" aria-hidden="true"><use href="#burst"/></svg>Education</h2>
+        <div class="rows">
+          <article>
+            <p class="eyebrow">2023 – 2027 (expected)</p>
+            <h3>Universiti Malaya</h3>
+            <p class="degree">Bachelor of Computer Science (Software Engineering)</p>
+            <p><strong>CGPA 3.69 / 4.00</strong></p>
+            <div class="honour"><svg class="icon i-award" aria-hidden="true"><use href="#award"/></svg><div><h4>Dean’s Award</h4><p>Semester 2 of 2024/25 (GPA 3.91) and 2025/26 (GPA 3.92)</p></div></div>
+            <div class="honour"><svg class="icon i-book" aria-hidden="true"><use href="#book"/></svg><div><h4>Student exchange</h4><p>Renmin University of China, Beijing</p></div></div>
+          </article>
+          <article>
+            <p class="eyebrow">2022 – 2023 <span>Matriculation</span></p>
+            <h3>Kolej Matrikulasi Negeri Sembilan</h3>
+            <p class="result"><svg class="icon" aria-hidden="true"><use href="#trophy"/></svg><span><strong>PNGK</strong> 3.92 / 4.00</span></p>
+          </article>
+          <article>
+            <p class="eyebrow">2017 – 2022 <span>Secondary school</span></p>
+            <h3>SMK Sultan Ibrahim</h3>
+            <p class="result"><svg class="icon" aria-hidden="true"><use href="#certificate"/></svg><span><strong>SPM</strong> 8A+, 1A, 1A−</span></p>
+            <p class="result"><svg class="icon" aria-hidden="true"><use href="#open-book"/></svg><span><strong>PT3</strong> 9A</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-label="Contact">
+      <div class="wrap">
+        <div class="offer">
+          <p>I’m looking for a 24-week internship in software engineering.</p>
+          <div class="contact-links">
+            <a href="https://github.com/lowendong" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/lowendong/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+            <a href="https://www.instagram.com/en__dong/" target="_blank" rel="noopener noreferrer" title="@en__dong"><svg class="icon" aria-hidden="true"><use href="#instagram"/></svg>Instagram</a>
+          </div>
+          <div class="email-row">
+            <a href="mailto:lowendong@gmail.com" class="email">lowendong@gmail.com <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <button hidden type="button" class="icon-button copy" aria-label="Copy email address" title="Copy email address"><svg class="icon i-copy" aria-hidden="true"><use href="#copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#check"/></svg></button>
+            <output aria-live="polite"></output>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Low En Dong</span>
+      <div>
+        <a href="https://github.com/lowendong" target="_blank" rel="noopener noreferrer" class="link">GitHub <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://www.linkedin.com/in/lowendong/" target="_blank" rel="noopener noreferrer" class="link">LinkedIn <svg class="icon i-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#about" class="link">Back to top <svg class="icon i-down" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
